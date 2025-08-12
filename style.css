@@ -1,0 +1,51 @@
+img{
+  border-radius: 120%;
+  border: dotted green;  
+}
+.sandwiches-card {
+    background-color: #5782fa;
+    width: 100%;
+}
+
+.toppings {
+    background-color: #46fd83;
+    width:100%;
+}
+
+.vegetables {
+    background-color: #bff839;
+    width: 100%;
+}
+
+.cereal {
+    background-color: #fc672c;
+    width: 100%;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+    width: 200px;
+}
+
+button:hover{
+    color:#a1044e;
+    animation-delay: 5ms;
+}
+
+.grid-item {
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+    border: solid;
+    outline: 0;
+    padding: 6px;
+    color: black;
+    text-align: center;
+    cursor: pointer;
+    font-family: 'Times New Roman';
+    justify-content: space-evenly;
+    margin: 10px;
+    height: 300px;
+}
