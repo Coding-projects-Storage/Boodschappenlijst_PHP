@@ -1,12 +1,11 @@
 <?php
-require_once 'functions.php';
+ $routes = [
+     '/' => './controllers/index.php',
+     '/create' => './controllers/create.php',
+     '/contact' => './views/contact.view.php' // todo: moet naar controller verwijzen
+ ];
 
-$routes = [
-    '/' => '/controllers/index.php',
-    '/create' => '/controllers/create.php'
-];
-
-$uri = $_SERVER['REQUEST_URI'];
+ $uri = $_SERVER['REQUEST_URI'];
 
  function routeToController($uri, $routes) {
     if (array_key_exists($uri, $routes)) {
@@ -16,7 +15,7 @@ $uri = $_SERVER['REQUEST_URI'];
         require 'views/404.php';
         exit;
     }
-}
+ }
 
-routeToController($uri, $routes);
+ routeToController($uri, $routes);
 ?>

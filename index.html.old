@@ -12,10 +12,12 @@
         <header>
             <img src="grocery-store-logo-3B65A40953-seeklogo.com.png">
             <h1>Product list.</h1>
+       </header>
     </section>
-    </header>
+
     <section>
         <div class="grid-container">
+            
             <div class="grid-item sandwiches-card">
                 <dt>Sandwiches</dt>
                 <img src="Bread-Recipe-5-2.jpg" alt="Loaf of bread." style="width: 45px;">
@@ -23,6 +25,7 @@
                 <p class="price">$1.99</p>
                 <p><button>Add to shopping cart.</button></p>
             </div>
+
             <div class="grid-item toppings">
                 <dt>Bread toppings</dt>
                 <img src="Emmentaler_Premier_Cru.jpg" alt="Bread toppings" style="width: 100px;">
@@ -30,6 +33,7 @@
                 <p class="price">$0.79</p>
                 <p><button>Add to shopping cart.</button></p>
             </div>
+
             <div class="grid-item vegetables">
                 <dt>Vegetables</dt>
                 <img src="eating-a-lot-of-vegetables.jpg" alt="Bunch of vedgetables" style="width: 100px;">
@@ -37,6 +41,7 @@
                 <p class="price">$0.85/kg</p>
                 <p><button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="">Add to shopping cart.</button></p>
             </div>
+
             <div class="grid-item cereal">
                 <dt>Cereal</dt>
                 <img src="healthy-cereal-or-unhealthy-cereal.png.webp" alt="Our cereal brands." style="width: 100px;">

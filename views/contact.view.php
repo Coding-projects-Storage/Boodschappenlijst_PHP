@@ -12,9 +12,8 @@
 
     <h1>Contactformulier.</h1>
     
-    <form>
 
-        <form>
+        <form method="POST" action="/contact">
 
             <div class="form-group">
               <label for="exampleInputEmail1">Email address</label>
@@ -34,7 +33,6 @@
 
             <button type="submit" class="btn btn-primary">Submit form.</button>
 
-          </form>
-    </form>
+        </form>
 </body>
 </html>

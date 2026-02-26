@@ -49,3 +49,7 @@ button:hover{
     margin: 10px;
     height: 300px;
 }
+
+.active {
+    font-weight: 500;
+}
